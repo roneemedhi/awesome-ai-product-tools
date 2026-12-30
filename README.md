@@ -7,9 +7,9 @@ Product advice is easy to find and hard to use. This list collects small tools t
 🚀 **Live Interactive Demo:** [Launch App](https://awesometools.productbyronee.me)
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-![Awesome AI Product Tools showcase page with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio, Product Roadmap Prioritiser and Housie Host, each with a Live product link](docs/preview-desktop.jpg)
+![Awesome AI Product Tools showcase with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio and Product Roadmap Prioritiser](docs/preview-desktop.jpg)
 
-![Phone preview](docs/preview-phone.jpg)
+![Awesome AI Product Tools showcase on a phone, single column with heading and stacked cards for AgentDesk, AI Product Audit Scorecard and AI Feature ROI Calculator](docs/preview-phone.jpg)
 
 ## Who it is for
 
@@ -26,15 +26,15 @@ Product managers, founders and builders who want a quick, hands-on starting poin
 
 ## Start here
 
-| Tool | What it does | Try it |
-|---|---|---|
-| AgentDesk | Free agentic dashboard to plan and track AI agent work | https://agentdesk.productbyronee.me |
-| AI Product Audit Scorecard | Score AI readiness, strategy, data, delivery and commercial impact | https://audit.productbyronee.me |
-| AI Feature ROI Calculator | Estimate cost, time saved, revenue impact and payback for an AI feature | https://roi.productbyronee.me |
-| PM Interview Prep Studio | Role based questions, STAR story builder and answer scoring | https://interview.productbyronee.me |
-| Product Roadmap Prioritiser | Rank initiatives by impact, confidence, effort and strategic fit | https://roadmap.productbyronee.me |
-| Housie Host | Tambola tickets, voice caller and claim checker for family games | https://housie.productbyronee.me |
-| Leave Maximiser India | Plan long weekends with fixed, festival and company holidays | https://leave.productbyronee.me |
+| Tool | Category | What it does | Try it |
+|---|---|---|---|
+| AgentDesk | Agents | Free agentic dashboard to plan and track AI agent work | https://agentdesk.productbyronee.me |
+| AI Product Audit Scorecard | Audit | Score AI readiness, strategy, data, delivery and commercial impact | https://audit.productbyronee.me |
+| AI Feature ROI Calculator | ROI | Estimate cost, time saved, revenue impact and payback for an AI feature | https://roi.productbyronee.me |
+| PM Interview Prep Studio | Interview | Role based questions, STAR story builder and answer scoring | https://interview.productbyronee.me |
+| Product Roadmap Prioritiser | Planning | Rank initiatives by impact, confidence, effort and strategic fit | https://roadmap.productbyronee.me |
+| Housie Host | Everyday | Tambola tickets, voice caller and claim checker for family games | https://housie.productbyronee.me |
+| Leave Maximiser India | Everyday | Plan long weekends with fixed, festival and company holidays | https://leave.productbyronee.me |
 
 ## More live tools
 
@@ -61,6 +61,14 @@ The showcase is a single static page, with no package.json and no build step.
 ```bash
 python3 -m http.server 8000
 # then open http://localhost:8000
+```
+
+## Check links
+
+One command reports the HTTP status of every public URL in this README. It is report-only, sends no credentials, and lists redirects as redirects rather than treating them as success.
+
+```bash
+node scripts/check-links.mjs
 ```
 
 ## Tech stack
