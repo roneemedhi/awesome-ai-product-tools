@@ -5,6 +5,7 @@
 Product advice is easy to find and hard to use. This list collects small tools that already run in the browser, so you can try the idea in a minute instead of reading about it for an hour.
 
 🚀 **Live Interactive Demo:** [Launch App](https://awesometools.productbyronee.me)
+
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ![Awesome AI Product Tools showcase with cards for AgentDesk, AI Product Audit Scorecard, AI Feature ROI Calculator, PM Interview Prep Studio and Product Roadmap Prioritiser](docs/preview-desktop.jpg)
