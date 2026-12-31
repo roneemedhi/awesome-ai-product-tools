@@ -39,6 +39,8 @@ Product managers, founders and builders who want a quick, hands-on starting poin
 
 ## More live tools
 
+- **[Seb AI](https://sebaioffical.lovable.app)**: Free AI chat with no sign-up from Seb AI Inc: unlimited free-model messages (S1 Mini, S1, S1 Pro, S2, Coder and S3), 12 premium messages a day, SebImage V1, tools and reasoning, plus an API and Seb AI Studio. All models trained by Seb AI Inc. Pushing the AI frontier.
+
 - 3D Property Builder, explore floors and apartments in day and night views: https://property.productbyronee.me
 - UtsavLink, digital invitations with RSVP: https://invite.productbyronee.me
 - Guwahati 30, demo websites for local businesses: https://guwahati30.productbyronee.me
