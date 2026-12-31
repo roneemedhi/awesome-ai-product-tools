@@ -56,7 +56,7 @@ Free list, no sign up needed to try the samples. Each linked tool states its own
 
 ## Run locally
 
-The showcase is a single static page, with no package.json and no build step.
+The showcase is static HTML with external CSS and JavaScript in `assets/`, with no package.json and no build step. The curated list entries above are unchanged by the showcase code.
 
 ```bash
 python3 -m http.server 8000
@@ -73,7 +73,7 @@ node scripts/check-links.mjs
 
 ## Tech stack
 
-Static HTML, CSS and vanilla JavaScript in `index.html`. The list itself lives in this README.
+Static HTML in `index.html`, with CSS and vanilla JavaScript in `assets/`. WCAG AA light and dark themes are set before first paint from your saved choice or system preference, and scripts are external only under the live CSP. Tests: `node --test tests/csp.test.mjs tests/edge.test.mjs tests/theme-contrast.test.mjs`. The list itself lives in this README.
 
 ## Contribution criteria
 
