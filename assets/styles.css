@@ -1,0 +1,50 @@
+/* Awesome AI Product Tools showcase, Batch 3 revamp.
+   Semantic tokens: every text pair is WCAG AA in both themes, borders and
+   focus rings are at least 3:1. Ratios are asserted in tests.
+   Curated entries are unchanged; this file is presentation only. */
+:root{
+  --bg:#faf7f0;--surface:#ffffff;--text:#1a1a2e;--muted:#44403c;
+  --border:#8a6d3b;--accent:#7c4a03;--on-accent:#ffffff;--link:#7c4a03;
+  --focus:#7c4a03;--shadow:0 14px 36px rgba(90,60,10,.14);color-scheme:light;
+}
+html[data-theme="dark"]{
+  --bg:#0b1020;--surface:#151b31;--text:#f5f1e8;--muted:#d6cfc0;
+  --border:#7c86a8;--accent:#f2c66d;--on-accent:#0b1020;--link:#f2c66d;
+  --focus:#f2c66d;--shadow:0 14px 36px rgba(0,0,0,.45);color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;overflow-x:clip}
+img,video,canvas,svg{max-width:100%}
+main{width:min(1180px,100% - 32px);margin:0 auto;padding:48px 0 60px}
+@media(max-width:640px){main{width:calc(100% - 24px);padding-top:32px}}
+.topbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;letter-spacing:-.03em;margin:14px 0}
+h2{margin:0 0 8px;font-size:1.15rem}
+h3{margin:0 0 8px}
+.lede{color:var(--muted);max-width:68ch;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px;align-items:stretch}
+@media(max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;height:100%}
+.card p{color:var(--muted);margin:0 0 16px}
+.card a{margin-top:auto}
+a{color:var(--link)}
+.btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 18px;border-radius:999px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);font-weight:750;text-decoration:none;cursor:pointer;font:inherit}
+button.ghost,.btn.ghost{background:transparent;color:var(--text);border-color:var(--border)}
+label{display:block;font-weight:700;margin-top:14px}
+input{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;background:var(--surface);color:var(--text);margin:6px 0 12px;font:inherit}
+input:focus{border-color:var(--focus);outline:3px solid var(--focus);outline-offset:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;margin-top:24px;box-shadow:var(--shadow)}
+.muted{color:var(--muted)}
+.repo-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:28px}
+.repo-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 8px}
+footer{margin-top:40px;color:var(--muted);border-top:1px solid var(--border);padding-top:18px;text-align:center}
+footer a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:48px;padding:0 6px}
+.edge-examples{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.status-line{min-height:24px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media print{body{background:#fff;color:#000}}
