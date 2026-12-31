@@ -1,19 +1,9 @@
 import { filterTools, shortlistEstimate } from './logic.js';
-import { createWalkthrough } from './walkthrough.js';
 
 /* Curated entries, unchanged from the previous showcase page.
    Editorial changes belong in the README list, not in this UI file. */
 const tools = [["AgentDesk", "Plan and track AI agent work", "https://agentdesk.productbyronee.me"], ["AI Product Audit Scorecard", "Score AI readiness and commercial impact", "https://audit.productbyronee.me"], ["AI Feature ROI Calculator", "Estimate cost, time saved and payback", "https://roi.productbyronee.me"], ["PM Interview Prep Studio", "Role based questions and STAR builder", "https://interview.productbyronee.me"], ["Product Roadmap Prioritiser", "Rank by impact, confidence and effort", "https://roadmap.productbyronee.me"], ["Housie Host", "Tambola tickets, voice caller, claim checker", "https://housie.productbyronee.me"], ["Leave Maximiser India", "Plan long weekends and holidays", "https://leave.productbyronee.me"], ["3D Property Builder", "Explore floors and apartments day and night", "https://property.productbyronee.me"], ["UtsavLink", "Digital invitations with RSVP", "https://invite.productbyronee.me"], ["Guwahati 30", "Demo websites for local businesses", "https://guwahati30.productbyronee.me"], ["ResumeMatch", "Check a resume against a job description", "https://ats.productbyronee.me"], ["TripBudget", "Plan a trip budget in minutes", "https://trip.productbyronee.me"]];
 
-/* The six categories already used in the README Start here table. */
-const stations = [
-  { name: 'Agents', body: 'AgentDesk. Plan and track AI agent work, with approval points before anything sends.' },
-  { name: 'Audit', body: 'AI Product Audit Scorecard. Score AI readiness, strategy, data, delivery and commercial impact.' },
-  { name: 'ROI', body: 'AI Feature ROI Calculator. Estimate cost, time saved, revenue impact and payback for an AI feature.' },
-  { name: 'Interview', body: 'PM Interview Prep Studio. Role based questions, a STAR story builder and answer scoring.' },
-  { name: 'Planning', body: 'Product Roadmap Prioritiser. Rank initiatives by impact, confidence, effort and strategic fit.' },
-  { name: 'Everyday', body: 'Housie Host and Leave Maximiser India. Tambola games, and long weekends with fixed, festival and company holidays.' }
-];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -33,8 +23,6 @@ $('themeToggle').addEventListener('click', () => {
   try { localStorage.setItem('awesome-tools-theme', next); } catch { /* private mode */ }
   syncThemeButton();
 });
-
-createWalkthrough($('walkMount'), stations, { core: 'START HERE' });
 
 function renderTools(list) {
   $('tools').innerHTML = list.length
